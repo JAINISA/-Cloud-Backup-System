@@ -1,0 +1,6 @@
+token.json
+credentials/
+backup_log.txt
+restored_files
+__pycache__/
+.DS_Store
